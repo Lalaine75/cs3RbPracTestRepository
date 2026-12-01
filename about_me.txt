@@ -1,0 +1,4 @@
+about_me.txt
+
+Maria Fiona Brill Victoria E. Nadonga
+-Abstraction is when you show what is only meant to be shown to the users, which means hiding the processes that create the output seen.
