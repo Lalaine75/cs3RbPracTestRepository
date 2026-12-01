@@ -1,0 +1,3 @@
+Chatzkel Cuddy Esmeres
+
+Abstraction hides the internal features or the code that does the processes and only exposes the outputs for the user. Like a calculator, it only shows the numbers for the user but the process of calculating for the values is hidden.
