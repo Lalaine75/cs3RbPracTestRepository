@@ -1,0 +1,3 @@
+Xanthus Matthew G. Vermug
+
+Abstraction is like hiding the complex parts of a code so the website can be simpler for the user.
