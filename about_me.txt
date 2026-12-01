@@ -1,0 +1,1 @@
+Lilianne Mhiles Salorio : Abstraction simplifies the surface-level functions of a code to the users.
