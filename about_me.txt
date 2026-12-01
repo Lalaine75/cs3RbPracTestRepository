@@ -1,2 +1,2 @@
 Nishan Gary S. Jayasinghe Lindegdara
-In the field of computer science, abstraction means to reduce the complexity of things, simplify projects and to increase efficiency.
+In the field of computer science, abstraction means to hide and reduce the complexity of things showing only the needed simple parts
