@@ -1,0 +1,2 @@
+Philm ORlan D. Majam 
+Abstraction is when you use a function from the parent ABC class 
