@@ -1,4 +1,4 @@
 # cs3RbPracTestRepository
 
-Edited on GitHub  -- Lalaine Eraya Llose
+Edited on GitHub  -- Nishan Gary S. Jayasinghe Lindegara
 
