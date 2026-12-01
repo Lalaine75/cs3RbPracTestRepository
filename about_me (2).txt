@@ -1,0 +1,3 @@
+Marco Aisiah S. Evano
+
+Abstraction helps simplify complex systems by hiding unnecessary details and showing only what matters via a simple interface
