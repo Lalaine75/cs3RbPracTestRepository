@@ -1,1 +1,3 @@
-Liam
+Liam Xander G. Nacaytuna 9-RB
+
+Abstraction is to keep the complex parts of a process hidden and the simple/easy parts needed to know visible to prevent confusion.
