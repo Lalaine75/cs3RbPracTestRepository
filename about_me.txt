@@ -1,2 +1,2 @@
 Rayen Leigh C. Elecho
-1. Abstraction is hiding the complicated things and computations from the user to make the program simpler. In coding abstract classes are used so that child classes makes their own version of the methods with @abstractclass in the parent class.
+1. Abstraction is hiding the complicated things and computations from the user to make the program simpler. In coding abstract classes are used so that child classes makes their own version of the methods with @abstractmethod in the parent class.
